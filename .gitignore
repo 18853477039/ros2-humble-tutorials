@@ -1,0 +1,21 @@
+# colcon build artifacts
+build/
+install/
+log/
+
+# Upstream tutorial repositories cloned locally, not vendored
+ros2_ws/src/examples/
+ros2_ws/src/ros_tutorials/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# rosbag2 temporary files
+*.db3-wal
+*.db3-shm
