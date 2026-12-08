@@ -8,20 +8,6 @@ basics: workspaces and packages, C++/Python publisher–subscriber nodes, an
 
 This is a learning workspace, not a reusable library.
 
-## What this demonstrates
-
-- **Workspace & packages** — a `colcon` workspace with `ament_cmake` and
-  `ament_python` packages.
-- **Publisher / subscriber** — minimal talker and listener nodes in both C++
-  (`rclcpp`) and Python (`rclpy`), exchanging `std_msgs/msg/String` on
-  `/topic`.
-- **Components** — a minimal component-style node (`VincentDriver`) registered
-  with `rclcpp_components` and built as a shared library.
-- **rosbag2** — recording, inspecting, filtering and replaying `turtlesim`
-  topics; two sample bags are included under `bag_files/`.
-- **ROS 2 CLI** — exploring nodes, topics and messages with `ros2 node`,
-  `ros2 topic` and `ros2 bag` in `turtlesim`.
-
 ## Packages
 
 | Package | Build type | Contents |
